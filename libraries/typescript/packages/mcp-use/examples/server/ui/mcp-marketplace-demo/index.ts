@@ -22,7 +22,7 @@ const marketplaceApps = [
     connector: "Chat",
     description: "Real-time employee lookup from ServiceNow HR module",
     status: "Live",
-    icon: "👤",
+    icon: "HR",
   },
   {
     id: "finance-approval",
@@ -32,7 +32,7 @@ const marketplaceApps = [
     description:
       "Submit and track purchase orders, travel requests, and expense approvals",
     status: "Live",
-    icon: "💰",
+    icon: "FIN",
   },
   {
     id: "it-service-desk",
@@ -41,7 +41,7 @@ const marketplaceApps = [
     connector: "Chat",
     description: "Create and manage IT support tickets via ServiceNow",
     status: "Live",
-    icon: "🖥️",
+    icon: "IT",
   },
   // B2G Government
   {
@@ -52,7 +52,7 @@ const marketplaceApps = [
     description:
       "Look up and track citizen cases across agencies with full audit trail",
     status: "Live",
-    icon: "📋",
+    icon: "CASE",
   },
   {
     id: "compliance-check",
@@ -61,7 +61,7 @@ const marketplaceApps = [
     connector: "Chat",
     description: "Run real-time compliance checks against policy database",
     status: "Live",
-    icon: "✅",
+    icon: "COMP",
   },
   {
     id: "audit-reporting",
@@ -70,7 +70,7 @@ const marketplaceApps = [
     connector: "Synced",
     description: "Generate audit reports from indexed compliance data",
     status: "Coming Soon",
-    icon: "📊",
+    icon: "AUDIT",
   },
   // Education
   {
@@ -81,7 +81,7 @@ const marketplaceApps = [
     description:
       "Access student profiles, enrollment status, grades, and academic records",
     status: "Live",
-    icon: "🎓",
+    icon: "STU",
   },
   {
     id: "course-catalog",
@@ -90,7 +90,7 @@ const marketplaceApps = [
     connector: "Chat",
     description: "Search courses, check availability, and view schedules",
     status: "Live",
-    icon: "📚",
+    icon: "CRS",
   },
   {
     id: "lms-integration",
@@ -99,7 +99,7 @@ const marketplaceApps = [
     connector: "Custom MCP",
     description: "Deep integration with Canvas/Blackboard for assignments and grading",
     status: "Coming Soon",
-    icon: "📝",
+    icon: "LMS",
   },
 ];
 
@@ -526,7 +526,7 @@ server.tool(
 await server.listen();
 
 console.log(`
-🏪 MCP App Marketplace Demo Started!
+MCP App Marketplace Demo Started!
 
 Marketplace Discovery:
   - browse-marketplace    Browse apps by segment

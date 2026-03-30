@@ -85,7 +85,7 @@ export default function CaseTracker() {
         <div className="flex items-start justify-between mb-5">
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-lg">📋</span>
+              <span className={`text-xs font-bold px-1.5 py-0.5 rounded ${isDark ? "bg-emerald-900 text-emerald-300" : "bg-emerald-100 text-emerald-700"}`}>CASE</span>
               <h2
                 className={`text-xl font-bold ${
                   isDark ? "text-white" : "text-gray-900"
@@ -252,7 +252,7 @@ export default function CaseTracker() {
           <p
             className={`text-[10px] ${isDark ? "text-teal-400" : "text-teal-600"}`}
           >
-            🔒 Routed via Mirror Gateway · Synced Connector · Encrypted · Audit
+            Routed via Mirror Gateway · Synced Connector · Encrypted · Audit
             Logged
           </p>
         </div>

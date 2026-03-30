@@ -108,7 +108,7 @@ export default function ApprovalFlow() {
         <div className="flex items-start justify-between mb-5">
           <div>
             <div className="flex items-center gap-2 mb-1">
-              <span className="text-lg">💰</span>
+              <span className={`text-xs font-bold px-1.5 py-0.5 rounded ${isDark ? "bg-indigo-900 text-indigo-300" : "bg-indigo-100 text-indigo-700"}`}>FIN</span>
               <h2
                 className={`text-xl font-bold ${
                   isDark ? "text-white" : "text-gray-900"
@@ -236,7 +236,7 @@ export default function ApprovalFlow() {
           }`}
         >
           <p className={`text-[10px] ${isDark ? "text-teal-400" : "text-teal-600"}`}>
-            🔒 Routed via Mirror Gateway · Custom MCP Connector · Encrypted
+            Routed via Mirror Gateway · Custom MCP Connector · Encrypted
           </p>
         </div>
       </div>

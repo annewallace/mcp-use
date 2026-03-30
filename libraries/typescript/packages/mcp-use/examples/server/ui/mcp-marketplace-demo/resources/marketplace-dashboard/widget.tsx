@@ -63,7 +63,7 @@ function AppCard({ app }: { app: App }) {
       className={`rounded-xl border p-4 ${colors.bg} ${colors.border} transition-shadow hover:shadow-md`}
     >
       <div className="flex items-start justify-between mb-2">
-        <span className="text-2xl">{app.icon}</span>
+        <span className={`text-[10px] font-bold px-1.5 py-0.5 rounded ${colors.badge}`}>{app.icon}</span>
         <span
           className={`text-xs font-medium px-2 py-0.5 rounded-full ${
             app.status === "Live"
@@ -196,7 +196,7 @@ export default function MarketplaceDashboard() {
           <p
             className={`text-xs ${isDark ? "text-teal-400" : "text-teal-700"}`}
           >
-            🔒 All traffic routed through <strong>Mirror Gateway</strong> —
+            All traffic routed through <strong>Mirror Gateway</strong> —
             encrypted · policy enforced · audit logged
           </p>
         </div>
